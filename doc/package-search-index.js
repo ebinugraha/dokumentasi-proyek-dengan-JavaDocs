@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"javadocs_tugas","l":"javadocs_tugas"}];updateSearchResults();

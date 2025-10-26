@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"javadocs_tugas","l":"Dosen"},{"p":"javadocs_tugas","l":"JadwalKuliah"},{"p":"javadocs_tugas","l":"Mahasiswa"},{"p":"javadocs_tugas","l":"Main"},{"p":"javadocs_tugas","l":"MataKuliah"},{"p":"javadocs_tugas","l":"Universitas"}];updateSearchResults();
